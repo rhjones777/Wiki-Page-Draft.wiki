@@ -1,0 +1,3 @@
+# What is PawPartner about?
+At PawPartner, we're passionate about enhancing the volunteer experience in animal shelters. Understanding the vital role volunteers play in animal care, we've developed an easy to use iPad app that connects directly to your shelter's existing management software, such as Shelter Manager, ShelterLuv, and more. This integration ensures that volunteers have real-time access to the most up-to-date information about each animal they may interact with. Watch [this video](https://pawpartner.app/tutorials/v/full-app-walkthrough) to see an overview of how PawPartner works.
+
