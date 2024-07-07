@@ -1,0 +1,1 @@
+# Your donation will help cover the costs of maintaining and improving PawPartner. To make a financial contribution, click [here](https://www.paypal.com/donate/?hosted_button_id=9P4KRLT2J3W9S). To see all the costs associated with keeping PawPartner running and to see other non-financial ways to contribute click [here](https://pawpartner.app/contribute).
